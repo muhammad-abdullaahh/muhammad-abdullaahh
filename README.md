@@ -18,7 +18,7 @@
 
 ## 🧠 About Me
 
-I'm a Full-Stack Developer and Computer Engineering undergraduate at **Bahria University, Karachi**, specializing in **Python (FastAPI)**, **React**, and **PostgreSQL**. I architect and build scalable web applications, RESTful APIs, and production databases—from clean relational schemas up to responsive user interfaces and Dockerized cloud deployments.
+I'm a Full-Stack Developer and Software Engineering undergraduate at **Bahria University, Karachi**, specializing in **Python (FastAPI)**, **React**, and **PostgreSQL**. I architect and build scalable web applications, RESTful APIs, and production databases—from clean relational schemas up to responsive user interfaces and Dockerized cloud deployments.
 
 🎯 **Core Engineering Focus:**
 - ⚙️ **Backend & APIs:** FastAPI, Python 3.12, async SQLAlchemy, Pydantic validation, JWT authentication, and automated testing (`pytest` / `unittest`)
