@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Muhammad Abdullah
 
-**Full-Stack Developer · Python, FastAPI, React & PostgreSQL**
+**Software Enigneer · Python, FastAPI, React & PostgreSQL**
 
 📍 Karachi, Pakistan 🇵🇰 · Available for Freelance & Contract Projects
 
